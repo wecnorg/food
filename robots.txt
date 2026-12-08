@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://food.wecn.org/sitemap.xml
+Sitemap: https://food.wecn.org/sitemap-en.xml
